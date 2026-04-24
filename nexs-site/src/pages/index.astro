@@ -535,23 +535,33 @@ import Layout from '../layouts/Layout.astro';
     }
   </style>
 
-  <script>
+  <script is:inline>
     document.addEventListener('DOMContentLoaded', function() {
 
-      // Mobile nav toggle
       var toggles = document.querySelectorAll('.mobile-nav-toggle');
       var sidecar = document.getElementById('sidecarNav');
+      var overlay = document.querySelector('.body-overlay');
+
       toggles.forEach(function(toggle) {
         toggle.addEventListener('click', function() {
           if (sidecar) sidecar.classList.toggle('is-mobile-nav-active');
           toggles.forEach(function(t) { t.classList.toggle('is-active'); });
+          if (overlay) overlay.classList.toggle('is-overlay-active');
+          document.body.classList.toggle('mobile-nav-open');
         });
       });
 
-      // Header show-on-scroll
+      if (overlay) {
+        overlay.addEventListener('click', function() {
+          if (sidecar) sidecar.classList.remove('is-mobile-nav-active');
+          toggles.forEach(function(t) { t.classList.remove('is-active'); });
+          overlay.classList.remove('is-overlay-active');
+          document.body.classList.remove('mobile-nav-open');
+        });
+      }
+
       var header = document.getElementById('header');
       if (header && header.classList.contains('show-on-scroll')) {
-        var lastScrollY = 0;
         function handleScroll() {
           var scrollY = window.pageYOffset || document.documentElement.scrollTop;
           if (scrollY > 100) {
@@ -559,13 +569,11 @@ import Layout from '../layouts/Layout.astro';
           } else {
             header.classList.remove('is-scrolled');
           }
-          lastScrollY = scrollY;
         }
         window.addEventListener('scroll', handleScroll, { passive: true });
         handleScroll();
       }
 
-      // Gallery slider
       var slides = document.querySelectorAll('.gallery-slide');
       var currentSlide = 0;
       var slideCount = slides.length;
@@ -588,7 +596,6 @@ import Layout from '../layouts/Layout.astro';
         setInterval(function() { showSlide(currentSlide + 1); }, 5000);
       }
 
-      // NExS embed initialization
       function loadNexsApp(containerId, appUrl) {
         var container = document.getElementById(containerId);
         if (!container) return;
