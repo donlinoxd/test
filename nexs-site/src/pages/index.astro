@@ -1,17 +1,609 @@
 ---
-
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <div id="sidecarNav">
+    <div id="mobileNavWrapper" class="nav-wrapper">
+      <nav id="mobileNavigation">
+        <div class="collection active homepage">
+          <a href="/">Home</a>
+        </div>
+        <div class="folder">
+          <div class="folder-toggle">Case Studies</div>
+          <div class="subnav">
+            <div class="collection"><a href="/calculators-1">Calculators</a></div>
+            <div class="collection"><a href="/dashboards-1">Dashboards</a></div>
+            <div class="collection"><a href="/sor">Smart Forms</a></div>
+            <div class="collection"><a href="/interactivegraphics-1">Interactive Graphics</a></div>
+            <div class="collection"><a href="/tools-for-utilities">Tools for Public Utilities</a></div>
+          </div>
+        </div>
+        <div class="folder">
+          <div class="folder-toggle">Tutorials</div>
+          <div class="subnav">
+            <div class="collection"><a href="/getting-started">Getting Started with NExS</a></div>
+            <div class="collection"><a href="/hello-world">Hello World</a></div>
+            <div class="collection"><a href="/creating-your-first-app">Creating Your First App</a></div>
+            <div class="collection"><a href="/going-further">Going Further: NExS.app</a></div>
+            <div class="collection"><a href="/summarizing-data">Summarizing Data with NExS</a></div>
+          </div>
+        </div>
+        <div class="folder">
+          <div class="folder-toggle">Documentation</div>
+          <div class="subnav">
+            <div class="collection"><a href="/app-configuration-the-nexsapp-worksheet">App Configuration - the NExS.app worksheet</a></div>
+            <div class="collection"><a href="/the-nexs-embedded-api">The NExS Embedded API</a></div>
+            <div class="collection"><a href="/declarative-api-demo">Declarative API Demo</a></div>
+            <div class="collection"><a href="/wordpress-plugin">NExS WordPress Plugin</a></div>
+          </div>
+        </div>
+        <div class="folder">
+          <div class="folder-toggle">Salesforce</div>
+          <div class="subnav">
+            <div class="external"><a href="https://sheets.nexs.com">Introducing NExS Sheets</a></div>
+          </div>
+        </div>
+        <div class="collection">
+          <a href="/contact-main-nav">Contact Us</a>
+        </div>
+        <div class="external">
+          <a href="https://platform.nexs.com">SIGN IN</a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <div id="siteWrapper" class="clearfix">
+    <div class="sqs-cart-dropzone"></div>
+
+    <header id="header" class="show-on-scroll" role="banner">
+      <div class="header-inner">
+        <div id="logoWrapper" class="wrapper">
+          <h1 id="logoImage"><a href="/"><img src="/images/logo-white.png" alt="NExS" /></a></h1>
+        </div><!--
+        --><div class="mobile-nav-toggle"><div class="top-bar"></div><div class="middle-bar"></div><div class="bottom-bar"></div></div><div class="mobile-nav-toggle fixed-nav-toggle"><div class="top-bar"></div><div class="middle-bar"></div><div class="bottom-bar"></div></div><!--
+        --><div id="headerNav">
+          <div id="mainNavWrapper" class="nav-wrapper">
+            <nav id="mainNavigation">
+              <div class="collection active homepage">
+                <a href="/">Home</a>
+              </div>
+              <div class="folder">
+                <div class="folder-toggle">Case Studies</div>
+                <div class="subnav">
+                  <div class="collection"><a href="/calculators-1">Calculators</a></div>
+                  <div class="collection"><a href="/dashboards-1">Dashboards</a></div>
+                  <div class="collection"><a href="/sor">Smart Forms</a></div>
+                  <div class="collection"><a href="/interactivegraphics-1">Interactive Graphics</a></div>
+                  <div class="collection"><a href="/tools-for-utilities">Tools for Public Utilities</a></div>
+                </div>
+              </div>
+              <div class="folder">
+                <div class="folder-toggle">Tutorials</div>
+                <div class="subnav">
+                  <div class="collection"><a href="/getting-started">Getting Started with NExS</a></div>
+                  <div class="collection"><a href="/hello-world">Hello World</a></div>
+                  <div class="collection"><a href="/creating-your-first-app">Creating Your First App</a></div>
+                  <div class="collection"><a href="/going-further">Going Further: NExS.app</a></div>
+                  <div class="collection"><a href="/summarizing-data">Summarizing Data with NExS</a></div>
+                </div>
+              </div>
+              <div class="folder">
+                <div class="folder-toggle">Documentation</div>
+                <div class="subnav">
+                  <div class="collection"><a href="/app-configuration-the-nexsapp-worksheet">App Configuration - the NExS.app worksheet</a></div>
+                  <div class="collection"><a href="/the-nexs-embedded-api">The NExS Embedded API</a></div>
+                  <div class="collection"><a href="/declarative-api-demo">Declarative API Demo</a></div>
+                  <div class="collection"><a href="/wordpress-plugin">NExS WordPress Plugin</a></div>
+                </div>
+              </div>
+              <div class="folder">
+                <div class="folder-toggle">Salesforce</div>
+                <div class="subnav">
+                  <div class="external"><a href="https://sheets.nexs.com">Introducing NExS Sheets</a></div>
+                </div>
+              </div>
+              <div class="collection">
+                <a href="/contact-main-nav">Contact Us</a>
+              </div>
+              <div class="external">
+                <a href="https://platform.nexs.com">SIGN IN</a>
+              </div>
+            </nav>
+          </div>
+          <style>.mobile-nav-toggle-label { display: inline-block !important; }</style>
+        </div>
+      </div>
+    </header>
+
+    <div id="promotedGalleryWrapper" class="sqs-layout promoted-gallery-wrapper"><div class="row"><div class="col"></div></div></div>
+
+    <div class="banner-thumbnail-wrapper has-description">
+      <div class="color-overlay"></div>
+      <figure id="thumbnail" class="loading content-fill">
+        <img src="/images/hero-background.jpg" alt="Website Image.jpg" />
+      </figure>
+      <div class="desc-wrapper">
+        <p style="white-space:pre-wrap;"><strong>Online calculators,</strong></p>
+        <p style="white-space:pre-wrap;"><strong>Smart forms,</strong></p>
+        <p style="white-space:pre-wrap;"><strong>Dashboards and more.</strong></p>
+        <p style="white-space:pre-wrap;"><strong>Powered by your spreadsheets.</strong></p>
+      </div>
+    </div>
+
+    <main id="page" role="main">
+      <div id="content" class="main-content">
+        <div class="sqs-layout sqs-grid-12 columns-12" id="page-6489a0e91b2cba7e3f09b95a">
+          <div class="row sqs-row">
+            <div class="col sqs-col-12 span-12">
+
+              <div class="sqs-block html-block sqs-block-html" id="block-045159bf68cef269745a">
+                <div class="sqs-block-content">
+                  <div class="sqs-html-content">
+                    <h2 style="text-align:center;white-space:pre-wrap;"><strong><em>If you know how create a spreadsheet you can easily create engaging, secure, mobile-friendly applications such as calculators, smart forms, dashboards, and more. Embed them in your organization's web pages or install them on your devices.</em></strong></h2>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sqs-block horizontalrule-block sqs-block-horizontalrule" id="block-e3a096b91fdb5ef5ce04">
+                <div class="sqs-block-content"><hr /></div>
+              </div>
+
+              <div class="sqs-block html-block sqs-block-html" id="block-82f316600c0c483654a6">
+                <div class="sqs-block-content">
+                  <div class="sqs-html-content">
+                    <h3 style="white-space:pre-wrap;"><strong>No Coding Required</strong></h3>
+                    <p style="white-space:pre-wrap;">All you need to know to build a NExS app is how to create a spreadsheet. Apps are easily created using any spreadsheet editor, such as Excel or Google Sheets. Design your app with Excel, upload the spreadsheet file to the NExS platform, choose among the sharing options to embed the app on your web page or install it on a mobile device, and you're done!</p>
+                    <h3 style="white-space:pre-wrap;"><strong>Powered by Spreadsheet Formulas</strong></h3>
+                    <p style="white-space:pre-wrap;">NExS is unique in that your app's functionality is entirely driven by spreadsheet formulas. Do calculations, summarize data, validate smart forms - all with spreadsheet formulas. If you know how to use formulas, you know how to build a powerful app with NExS.</p>
+                    <h3 style="white-space:pre-wrap;"><strong>EngaginG, Interactive Content</strong></h3>
+                    <p style="white-space:pre-wrap;">NExS includes a variety of built-in components to enhance the user's experience, making your apps more engaging and easy to use. Interactive content gets your visitors' attention and keeps them on your page longer.</p>
+                    <h3 style="white-space:pre-wrap;"><strong>Secure</strong></h3>
+                    <p style="white-space:pre-wrap;">NExS apps are secure by design. You only expose elements of the spreadsheet that users need to see. Proprietary data and spreadsheet formulas are never exposed.</p>
+                    <h3 style="white-space:pre-wrap;"><strong>Responsive</strong></h3>
+                    <p style="white-space:pre-wrap;">NExS apps will responsively resize to work equally well on both mobile devices and desktop displays.</p>
+                    <h3 style="white-space:pre-wrap;"><strong>Flexible</strong></h3>
+                    <p style="white-space:pre-wrap;">NExS apps can be configured in various ways to meet a broad range of needs, with options for sharing, password protection, access codes, and more. Apps may be seamlessly embedded in a web page or installed on a mobile device as a progressive web app (PWA).</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Calculator Section -->
+              <div class="row sqs-row">
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block html-block sqs-block-html" id="block-dc60840d735392185d15">
+                    <div class="sqs-block-content">
+                      <div class="sqs-html-content">
+                        <h2 style="text-align:center;white-space:pre-wrap;"><strong><em>Calculators</em></strong></h2>
+                        <p style="white-space:pre-wrap;">Educate your target audience by creating an online calculator customized to show the return on investment for your product or service.</p>
+                        <p style="text-align:right;white-space:pre-wrap;"><strong>Try the live demo </strong>➤</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-button button-block" data-definition-name="website.components.button" id="block-0645d409154fd12dfb82">
+                    <div class="sqs-block-content">
+                      <div class="sqs-block-button-container sqs-block-button-container--center">
+                        <a href="/calculators-1" class="sqs-block-button-element--small sqs-button-element--tertiary sqs-block-button-element">
+                          Learn More
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-code code-block" data-definition-name="website.components.code" id="block-592a790d7124ce348bbb">
+                    <div class="sqs-block-content">
+                      <div class="sqs-code-container">
+                        <div style="text-align:center;font-style:italic;font-size:75%">Adjust the <b>sliders</b> to interact with the EV efficiency calculator...</div>
+                        <hr/>
+                        <div id="nexs-calc"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sqs-block horizontalrule-block sqs-block-horizontalrule" id="block-dfe4a9c84b9321e9dec3">
+                <div class="sqs-block-content"><hr /></div>
+              </div>
+
+              <!-- Dashboard Section -->
+              <div class="row sqs-row">
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block html-block sqs-block-html" id="block-e5b170054fc5560de91b">
+                    <div class="sqs-block-content">
+                      <div class="sqs-html-content">
+                        <h2 style="text-align:center;white-space:pre-wrap;"><strong><em>Dashboards</em></strong></h2>
+                        <p style="white-space:pre-wrap;">Keep your stakeholders informed by presenting key performance data in an interactive dashboard. Data comes to life when it's interactive!</p>
+                        <p style="text-align:right;white-space:pre-wrap;"><strong>Try the live demo </strong>➤</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-button button-block" data-definition-name="website.components.button" id="block-7ca171da6c212c3ad832">
+                    <div class="sqs-block-content">
+                      <div class="sqs-block-button-container sqs-block-button-container--center">
+                        <a href="/dashboards-1" class="sqs-block-button-element--small sqs-button-element--tertiary sqs-block-button-element">
+                          Learn More
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-code code-block" data-definition-name="website.components.code" id="block-83157a54407d5c6a63b9">
+                    <div class="sqs-block-content">
+                      <div class="sqs-code-container">
+                        <div style="text-align:center;font-style:italic;font-size:75%">
+                          Use the <b>Region</b> and <b>Sales Rep</b> selectors to drill down into the sales data...
+                        </div>
+                        <hr/>
+                        <div id="nexs-dash"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sqs-block horizontalrule-block sqs-block-horizontalrule" id="block-b83fa3711531a6480a41">
+                <div class="sqs-block-content"><hr /></div>
+              </div>
+
+              <!-- Smart Forms Section -->
+              <div class="row sqs-row">
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block html-block sqs-block-html" id="block-08e16fc8a8efc6310913">
+                    <div class="sqs-block-content">
+                      <div class="sqs-html-content">
+                        <h2 style="text-align:center;white-space:pre-wrap;"><strong><em>Smarter Forms</em></strong></h2>
+                        <p style="white-space:pre-wrap;">By leveraging the power of spreadsheet formulas, smart forms created with NExS can be just as smart as you want them to be.</p>
+                        <p style="text-align:right;white-space:pre-wrap;"><strong>Try the live demo </strong>➤</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-button button-block" data-definition-name="website.components.button" id="block-cd1434eb7ecab5d632fa">
+                    <div class="sqs-block-content">
+                      <div class="sqs-block-button-container sqs-block-button-container--center">
+                        <a href="/sor" class="sqs-block-button-element--small sqs-button-element--tertiary sqs-block-button-element">
+                          Learn More
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-code code-block" data-definition-name="website.components.code" id="block-f77a0cc8ef265b7f54f8">
+                    <div class="sqs-block-content">
+                      <div class="sqs-code-container">
+                        <div style="text-align:center;font-style:italic;font-size:75%">
+                          Click on one of the <b>green buttons</b> to schedule an appointment...
+                        </div>
+                        <hr/>
+                        <div id="nexs-forms"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sqs-block horizontalrule-block sqs-block-horizontalrule" id="block-12a59cdb65da4a453b6c">
+                <div class="sqs-block-content"><hr /></div>
+              </div>
+
+              <!-- Interactive Graphics Section -->
+              <div class="row sqs-row">
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block html-block sqs-block-html" id="block-144df6f1a24b3abf0e84">
+                    <div class="sqs-block-content">
+                      <div class="sqs-html-content">
+                        <h2 style="text-align:center;white-space:pre-wrap;"><strong><em>Interactive Graphics</em></strong></h2>
+                        <p style="white-space:pre-wrap;">Creative, interactive content engages visitors to your site and keeps them on the page longer.</p>
+                        <p style="text-align:right;white-space:pre-wrap;"><strong>Try the live demo </strong>➤</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-button button-block" data-definition-name="website.components.button" id="block-d12aba7660c3204d0a58">
+                    <div class="sqs-block-content">
+                      <div class="sqs-block-button-container sqs-block-button-container--center">
+                        <a href="/interactivegraphics-1" class="sqs-block-button-element--small sqs-button-element--tertiary sqs-block-button-element">
+                          Learn more
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-code code-block" data-definition-name="website.components.code" id="block-b3e9e15414637e812009">
+                    <div class="sqs-block-content">
+                      <div class="sqs-code-container">
+                        <div style="text-align:center;font-style:italic;font-size:75%">
+                          Use the <b>QB</b> and <b>Game</b> selectors to drill down into the Wolfpack passing stats...
+                        </div>
+                        <hr/>
+                        <div id="nexs-graphics"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sqs-block horizontalrule-block sqs-block-horizontalrule" id="block-a34b8bc666638fabecf9">
+                <div class="sqs-block-content"><hr /></div>
+              </div>
+
+              <!-- Happy Customers -->
+              <div class="sqs-block html-block sqs-block-html" id="block-221f9820472b1b89d5cb">
+                <div class="sqs-block-content">
+                  <div class="sqs-html-content">
+                    <h1 style="white-space:pre-wrap;"><strong>A Few of our HAPPY CUSTOMERS</strong></h1>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Customer Logo Gallery -->
+              <div class="sqs-block gallery-block sqs-block-gallery" id="block-yui_3_17_2_1_1688672391035_17429">
+                <div class="sqs-block-content">
+                  <div class="customer-gallery clear">
+                    <div class="gallery-slides">
+                      <div class="gallery-slide"><img src="/images/customer-ipro.png" alt="iPro" /></div>
+                      <div class="gallery-slide"><img src="/images/customer-ncsu.png" alt="NCSU" /></div>
+                      <div class="gallery-slide"><img src="/images/customer-cleantech.png" alt="Clean Tech" /></div>
+                      <div class="gallery-slide"><img src="/images/customer-druckriegel.png" alt="Druckriegel" /></div>
+                      <div class="gallery-slide"><img src="/images/customer-belmont.png" alt="Belmont" /></div>
+                      <div class="gallery-slide"><img src="/images/customer-wilson.png" alt="Wilson" /></div>
+                      <div class="gallery-slide"><img src="/images/customer-rpu.png" alt="RPU" /></div>
+                      <div class="gallery-slide"><img src="/images/customer-czc.png" alt="CZC" /></div>
+                      <div class="gallery-slide"><img src="/images/customer-amlp.png" alt="AMLP" /></div>
+                    </div>
+                    <div class="gallery-controls">
+                      <button class="gallery-prev" aria-label="Previous Slide">&#8249;</button>
+                      <button class="gallery-next" aria-label="Next Slide">&#8250;</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="preFooter">
+      <div class="pre-footer-inner">
+        <div class="sqs-layout sqs-grid-12 columns-12" id="preFooterBlocks">
+          <div class="row sqs-row">
+            <div class="col sqs-col-12 span-12">
+              <div class="row sqs-row">
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block" data-definition-name="website.components.spacer" id="block-yui_3_17_2_6_1506207485562_63706">
+                    <div class="sqs-block-content">&nbsp;</div>
+                  </div>
+                  <div class="sqs-block website-component-block sqs-block-website-component sqs-block-socialaccountlinks social-account-links-block social-account-links-v2-block" data-definition-name="website.components.socialLinks" id="block-yui_3_17_2_1_1410291973006_4664">
+                    <div class="sqs-block-content">
+                      <div class="sqs-block-socialaccountlinks-content">
+                        <div class="sqs-svg-icon--outer social-icon-alignment-center social-icons-color-black social-icons-size-extra-large social-icons-shape-circle social-icons-style-knockout">
+                          <nav class="sqs-svg-icon--list">
+                            <a href="https://twitter.com/NExS_Software" target="_blank" class="sqs-svg-icon--wrapper twitter-unauth" aria-label="Twitter">
+                              <div>
+                                <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
+                                  <use class="sqs-use--icon" xlink:href="#twitter-unauth-icon"></use>
+                                  <use class="sqs-use--mask" xlink:href="#twitter-unauth-mask"></use>
+                                </svg>
+                              </div>
+                            </a>
+                          </nav>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col sqs-col-6 span-6">
+                  <div class="sqs-block newsletter-block sqs-block-newsletter" id="block-yui_3_17_2_6_1506207485562_27528">
+                    <div class="sqs-block-content">
+                      <div class="newsletter-form-wrapper newsletter-form-wrapper--layoutStack newsletter-form-wrapper--alignLeft">
+                        <form class="newsletter-form" action="https://nexs.us16.list-manage.com/subscribe/post?u=4da9fc0a0aa67d35e1ef6d83b&id=d84e6bc264" method="POST" target="_blank">
+                          <header class="newsletter-form-header">
+                            <h2 class="newsletter-form-header-title">Join Our Mailing List</h2>
+                            <div class="newsletter-form-header-description"><p>Keep up with what's happening at NExS Software. Join our mailing list to receive updates on our product offerings.</p></div>
+                          </header>
+                          <div class="newsletter-form-body">
+                            <div class="newsletter-form-fields-wrapper form-fields" style="vertical-align: middle;">
+                              <div class="newsletter-form-field-wrapper form-item field email required" style="vertical-align: bottom;">
+                                <label class="newsletter-form-field-label title" for="email-field">Email Address</label>
+                                <input id="email-field" class="newsletter-form-field-element field-element" name="EMAIL" type="email" spellcheck="false" placeholder="Email Address" />
+                              </div>
+                            </div>
+                            <div class="newsletter-form-button-wrapper submit-wrapper" style="vertical-align: middle;">
+                              <button class="newsletter-form-button sqs-system-button sqs-editable-button-layout sqs-editable-button-style sqs-editable-button-shape sqs-button-element--primary" type="submit" value="Sign Up">
+                                <span class="newsletter-form-button-label">Sign Up</span>
+                                <span class="newsletter-form-button-icon"></span>
+                              </button>
+                            </div>
+                          </div>
+                          <div class="newsletter-form-footnote"></div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer id="footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="nav-wrapper back-to-top-nav"><nav><div class="back-to-top"><a href="#header">Back to Top</a></div></nav></div>
+        <div id="secondaryNavWrapper" class="nav-wrapper">
+          <nav id="secondaryNavigation">
+            <div class="collection">
+              <a href="/contact-us"><span>CONTACT US</span></a>
+            </div>
+            <div class="collection">
+              <a href="/privacy"><span>Privacy</span></a>
+            </div>
+            <div class="collection">
+              <a href="/terms"><span>Terms of Use</span></a>
+            </div>
+            <div class="collection">
+              <a href="/dmca"><span>DMCA</span></a>
+            </div>
+          </nav>
+        </div>
+        <div id="siteInfo">
+          <span class="site-address">NExS, 4001 Brothwell Court, Raleigh, NC, 27606, United States</span>
+          <a href="mailto:info@nexs.com" class="site-email"><span>info@nexs.com</span></a>
+        </div>
+        <div class="sqs-layout sqs-grid-12 columns-12" id="footerBlocks">
+          <div class="row sqs-row">
+            <div class="col sqs-col-12 span-12">
+              <div class="sqs-block html-block sqs-block-html" id="block-bed2971c3ad022f26c18">
+                <div class="sqs-block-content">
+                  <div class="sqs-html-content">
+                    <p style="text-align:center;white-space:pre-wrap;">Copyright &copy; 2021 NExS Software, Inc. All rights reserved.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <style>
+    .customer-gallery {
+      position: relative;
+      overflow: hidden;
+      padding: 0 40px;
+    }
+    .gallery-slides {
+      position: relative;
+      height: 120px;
+    }
+    .gallery-slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 0.5s ease-in-out;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .gallery-slide.active {
+      opacity: 1;
+    }
+    .gallery-slide img {
+      max-height: 100%;
+      max-width: 80%;
+      object-fit: contain;
+    }
+    .gallery-controls {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      transform: translateY(-50%);
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+    .gallery-controls button {
+      pointer-events: all;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: #999;
+      padding: 8px;
+    }
+    .gallery-controls button:hover {
+      color: #333;
+    }
+
+    #nexs-calc,
+    #nexs-dash,
+    #nexs-forms,
+    #nexs-graphics {
+      min-height: 300px;
+    }
+  </style>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+
+      // Mobile nav toggle
+      var toggles = document.querySelectorAll('.mobile-nav-toggle');
+      var sidecar = document.getElementById('sidecarNav');
+      toggles.forEach(function(toggle) {
+        toggle.addEventListener('click', function() {
+          if (sidecar) sidecar.classList.toggle('is-mobile-nav-active');
+          toggles.forEach(function(t) { t.classList.toggle('is-active'); });
+        });
+      });
+
+      // Header show-on-scroll
+      var header = document.getElementById('header');
+      if (header && header.classList.contains('show-on-scroll')) {
+        var lastScrollY = 0;
+        function handleScroll() {
+          var scrollY = window.pageYOffset || document.documentElement.scrollTop;
+          if (scrollY > 100) {
+            header.classList.add('is-scrolled');
+          } else {
+            header.classList.remove('is-scrolled');
+          }
+          lastScrollY = scrollY;
+        }
+        window.addEventListener('scroll', handleScroll, { passive: true });
+        handleScroll();
+      }
+
+      // Gallery slider
+      var slides = document.querySelectorAll('.gallery-slide');
+      var currentSlide = 0;
+      var slideCount = slides.length;
+      if (slideCount > 0) {
+        slides[0].classList.add('active');
+      }
+
+      function showSlide(index) {
+        slides.forEach(function(s) { s.classList.remove('active'); });
+        currentSlide = ((index % slideCount) + slideCount) % slideCount;
+        slides[currentSlide].classList.add('active');
+      }
+
+      var prevBtn = document.querySelector('.gallery-prev');
+      var nextBtn = document.querySelector('.gallery-next');
+      if (prevBtn) prevBtn.addEventListener('click', function() { showSlide(currentSlide - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function() { showSlide(currentSlide + 1); });
+
+      if (slideCount > 1) {
+        setInterval(function() { showSlide(currentSlide + 1); }, 5000);
+      }
+
+      // NExS embed initialization
+      function loadNexsApp(containerId, appUrl) {
+        var container = document.getElementById(containerId);
+        if (!container) return;
+        var script = document.createElement('script');
+        script.className = 'nexs';
+        script.src = 'https://static.nexs.com/js/nexs_embed.js';
+        script.setAttribute('data-nexs-app-url', appUrl);
+        container.appendChild(script);
+      }
+
+      loadNexsApp('nexs-calc', 'https://platform.nexs.com/app/b0c931fd-eff1-40c5-a2b6-63557448fca3');
+      loadNexsApp('nexs-dash', 'https://platform.nexs.com/app/db4fa8a4-aa15-471d-9923-9e55b4d47b1c');
+      loadNexsApp('nexs-forms', 'https://platform.nexs.com/app/1108be35-22ff-43d3-a548-abff35f2e516');
+      loadNexsApp('nexs-graphics', 'https://platform.nexs.com/app/15ef4b87-ea09-432d-9554-07a2dc343c24');
+
+    });
+  </script>
+</Layout>
